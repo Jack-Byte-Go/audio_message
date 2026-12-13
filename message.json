@@ -1,15 +1,1 @@
-{
-  "zh-Hans": {
-    "title": "使用的怎么样"
-    "subtitle": ["给我们一个评论吧",
-  "zh-Hant": {
-    title: 使用的怎麼樣,
-    "subtitle": 給我們一個評論吧
-  },
-  "en": How do you like it?
-  "ja": {{{
-    "title": "使ってみてどうですか",
-    "subtitle": "レビューをお願いします"
-  "ko": null,,
-}
-not-json
+{}
