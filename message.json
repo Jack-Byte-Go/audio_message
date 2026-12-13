@@ -4,7 +4,7 @@
     "subtitle": "给我们一个评论吧"
   },
   "zh-Hant": {
-    "title": "使用得怎麼樣",
+    "title": "使用的怎麼樣",
     "subtitle": "給我們一個評論吧"
   },
   "en": {
@@ -12,11 +12,11 @@
     "subtitle": "Leave us a review"
   },
   "ja": {
-    "title": "使ってみていかがですか",
-    "subtitle": "レビューを書いてください"
+    "title": "使ってみてどうですか",
+    "subtitle": "レビューをお願いします"
   },
   "ko": {
-    "title": "사용해 보니 어떠신가요",
+    "title": "사용해 보니 어떠세요",
     "subtitle": "리뷰를 남겨 주세요"
   }
 }
