@@ -1,1 +1,22 @@
-{}
+{
+  "zh-Hans": {
+    "title": "使用的怎么样",
+    "subtitle": "给我们一个评论吧"
+  },
+  "zh-Hant": {
+    "title": "使用的怎麼樣",
+    "subtitle": "給我們一個評論吧"
+  },
+  "en": {
+    "title": "How do you like it?",
+    "subtitle": "Leave us a review"
+  },
+  "ja": {
+    "title": "使ってみてどうですか",
+    "subtitle": "レビューをお願いします"
+  },
+  "ko": {
+    "title": "사용해 보니 어떠세요",
+    "subtitle": "리뷰를 남겨 주세요"
+  }
+}
